@@ -13,8 +13,8 @@ const Countries = () => {
 
     return (
         <div>
-            <h1>Country : {countries.length} </h1>
-            <div className='grid grid-cols-3 gap-6'>
+            <h1 className='text-2xl'>Country : {countries.length} </h1>
+            <div className='grid grid-cols-3 gap-6 mt-4 bg-gray-300'>
                 {
                     countries.map(country=> <Country
 
