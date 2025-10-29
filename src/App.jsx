@@ -5,8 +5,11 @@ function App() {
  
   return (
     <>
-      <h1 className='text-4xl text-center'>React world tour</h1>
-      <Countries></Countries>
+     
+     <div className='bg-blue-100 px-8 py-4'>
+       <h1 className='text-4xl text-center'>React world tour</h1>
+       <Countries></Countries>
+     </div>
     </>
   )
 }
